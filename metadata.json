@@ -1,0 +1,6 @@
+{
+  "name": "Akauntan AI Pintar",
+  "description": "Aplikasi lejar perakaunan perniagaan dengan pembantu AI chatbot, untung rugi, aliran tunai, komitmen, dan analitik graf interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
